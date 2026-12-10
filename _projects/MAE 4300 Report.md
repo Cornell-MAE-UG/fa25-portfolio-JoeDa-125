@@ -1,6 +1,6 @@
 ---
 layout: project
-title: MAE 4300 Report
+title: Engineers and Society
 description: MAE 4300 Final Submission
 technologies: []
 image: /assets/images/White_Background.png
