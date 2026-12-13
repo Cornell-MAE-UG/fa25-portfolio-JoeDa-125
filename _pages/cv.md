@@ -8,81 +8,63 @@ permalink: /cv/
 Download my <a href="{{ '/assets/CV.pdf' | relative_url }}">CV</a>
 
 
-**Email:** [jmd546@cornell.edu](mailto:jmd546@cornell.edu) | | | **Phone:** +1 917 525 7191
+**Email:** [jdalton6@outlook.com](mailto:jdalton6@outlook.com) | | | **Phone:** +1 917 525 7191
 
 ---
 
 #### About me
-Hello! My name is Joseph Dalton. I'm an aspiring engineering student with a passion for automotive design and testing. I aim to translate engineering principles to solve emerging issues and challenges
+Hello! My name is Joseph Dalton. I'm an aspiring engineering student with a passion for automotive design and testing. I aim to translate engineering principles to solve emerging issues and challenges.
 With expertise in modeling and simulation, I aim to expand my skill set by taking on new challenges and collaborating with motivated people.
+
 ---
 
 #### Education
-- **Cornell University**  
-  *Bachelor of Science in Mechanical and Aerospace Engineering*  
-  GPA: 3.9/4.0 | Graduation: May, 2025
+**Cornell University, College of Engineering** - Ithaca, NY
 
-- **Staten Island Academy**  
-  *High School Diploma*  
-  Graduation: June, 2023
+- **Master of Engineering, Mechanical Engineering**  
+  Expected December 2027
+
+- **Bachelor of Science, Mechanical Engineering**  
+  GPA: 3.9 | Dean's List all semesters | Expected May 2027
+
+**Relevant Coursework:** Mechanics of Materials, Fluid Mechanics, Engineering Simulations, Automotive Engineering
+
+---
+
+#### Experience
+- **Chassis Subteam Co-lead**  
+  *Cornell Electric Vehicles*  
+  September 2025 - Present
+  - Lead a 7-person subteam through the full design, analysis, and manufacture cycle of a carbon fiber monocoque chassis; manage schedules, supplier coordination, and cross-team integration with vehicle systems.
+  - Collaborated with 80+ engineers across subsystems and fabricated a carbon fiber chassis, contributing to a 20.5 mi/kWh autonomous electric vehicle that competed in the Shell Eco-Marathon.
+  - Applied ANSYS Fluent (CFD) to iterate aerodynamics design, reducing drag by 4% over the previous year.
+  - Executed carbon fiber layups, including mold prep, Duratek spray, resin ratios, and precise fiber placement.
+
+- **Project Engineer Intern**  
+  *Hudson River Ground Stabilization, Keller North America*  
+  May 2026 - August 2026
+  - Maintained Excel tracking sheets to document drilled-column progress and location data.
+  - Prepared daily site reports summarizing field activities, production, and site conditions.
+  - Conducted video pre-inspections of column locations to document conditions before drilling.
+  - Measured and tracked mudline elevations at column drilling locations to support accurate field records.
+
+- **Membrane Engineer**  
+  *Cornell CSalt*  
+  September 2024 - November 2025
+  - Procured a reverse osmosis membrane and pressure vessel, ensuring critical components met design and efficiency goals.
+  - Led procurement, testing, and integration of a carbon pre-filter to prevent pollutants from reaching the membrane.
+  - Researched and designed a wave-powered desalination device, winning 1st place at the 2025 Marine Energy Collegiate Competition for technical design.
 
 ---
 
 #### Skills
-- **Technical Writing**
-- **Communication**
-- **Software:** Autodesk Fusion 360, SolidWorks, ANSYS, MATLAB 
-- **Programming:** Python, MATLAB  
-- **Tools:** 3D Printing, Laser Cutting, Machining  
+- **CAD and Simulation:** ANSYS Fluent, AutoCAD, Fusion 360, ANSYS Mechanical
+- **Programming:** MATLAB, Java, Python, C++
+- **Fabrication:** Composite manufacturing, Machine shop certified
+- **Software:** Microsoft Excel, Adobe Photoshop
 
 ---
 
-#### Projects
-- **Cornell Electric Vehicles**:               
-  *Member of the chassis subteam. Supported the construction of carbon fiber monocoque through sanding, spraying, and laying up on high density foam molds, ensuring good carbon quality and structural integrity.*
-  - Executed carbon-fiber layups: mold prep, Duratek spray, resin ratios, and precise fiber placement
-  - Prepared and sanded molds to exact tolerances, yielding smoother surface finish and stronger fiber bonds
-  
-- **CFD Simulations Using ANSYS**:  
-  *Self taught ANSYS fluent through online courses and other resources. Used my skills to simulate airflow around CEV designs. This analysis was used study areas where future designs could have improved efficiency.*  
-  - Successfully simulated complex geometries and validated results with real world testing.
-  - Used validated results to improve efficiency of future designs.
-
-- **Cornell CSalt**:  
-  *Membrane subteam member. Researched and designed advanced water desalination system intended for use in costal communities with limited access to clean drinking water*  
-  - Winners of the 2024 MECC technical design competition.
-  - Researched and designed reverse osmosis filtration system for wave-powered desalination device.  
-
----
-
-#### Work Experience
-- **Lake Adventure Community Association - Swim Coach**  
- July, 2022 - August, 2024  
-  - Effectively communicated with and instructed children of all ages.
-  - Organized meets and fundraisers for the team.
-  - Led team to 3 consecutive championship victories. 
-
-
----
-
-#### Achievements & Certifications
-- Technical Design Challenge winner, Marine Energy Collegiate Competition (MECC), 2024 
-
----
-
-#### Courses
-Statics and Mechanics of Materials | Mechanical Design | Dynamics | Fluid Mechanics
-
---- 
-
-#### Extracurricular Activities
--	**Cornell University Men’s Club Swim,** Captain: Provided leadership to team for 2024 season.
-- **Cornell Car Club,** Member: Attended club meetings and gained valuable ownership insight from car owners.
-- **2025 Cornell University Move-In Volunteer**
-
----
-
-#### References
-Available upon request.
-
----
+#### Activities & Leadership
+- **Cornell University Men's Club Swim,** Captain: Led team as captain for the 2024 season.
+- **Cornell University Car Club,** Member: Participated in club meetings focused on automotive engineering and vehicle ownership.
