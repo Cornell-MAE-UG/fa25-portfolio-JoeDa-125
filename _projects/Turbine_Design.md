@@ -29,4 +29,4 @@ image: /assets/images/p_contour1.png
   <figcaption style="font-size: 0.9em; text-align: center; margin-top: 8px;"><strong>Figure 3.</strong> Measured power versus rotation rate at wind speeds of 4, 4.6, and 5 m/s. The 5 m/s test ended before reaching peak power.</figcaption>
 </figure>
 
-**My contribution:** I wrote the executive summary and the context, objectives, and design constraints sections of our final report. This meant defining the problem, laying out the targets and limits we judged the design against, documenting our main modeling assumptions, and summarizing the design, test results, and takeaways.
+**My contribution:** I wrote the executive summary and the context, objectives, and design constraints sections of our final report. This meant defining the problem, laying out the targets and limits we judged the design against, documenting our main modeling assumptions, and summarizing the design, test results, and takeaways. My involvement was not just limited to this, however, as I also assisted my groupmates with their sections when help was needed.
